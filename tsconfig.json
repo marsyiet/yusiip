@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "app/[locale]/idee-de-base"  ],
   "exclude": ["node_modules"]
 }

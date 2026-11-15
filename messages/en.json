@@ -1,0 +1,142 @@
+{
+    "Navbar": {
+        "search": "Search",
+        "follow": "Follow",
+        "login": "Login",
+        "logout": "Logout",
+        "seeAll": "{name}"
+    },
+    "Anounces": {
+        "title": "Don’t miss",
+        "callTitle": "Call for applications for a collective book",
+        "callText": "“Urban and digital development in Cameroon: towards smart governance through an open data ecosystem”",
+        "downloadSummary": "Download the summary (PDF)",
+        "congressTitle": "TIC-VILLE 2027 International Congress",
+        "congressText": "Digitalization of cities and territories: a step forward.",
+        "releaseTitle": "Just published, 2nd edition",
+        "startTitle": "Here we go!",
+        "startText": "Data: the heart of effective urban governance."
+    },
+    "Une": {
+        "une": "At the Headline"
+    },
+    "ThematicList": {
+        "seeAll": "See all news in {thematic} >"
+    },
+    "Actualites": {
+        "all": "All news",
+        "newsIn": "News in {name}",
+        "nominations": "Appointments and awards",
+        "empty": "No news yet.",
+        "by": "By",
+        "searchResults": "Results for “{query}”",
+        "noResults": "No article matches “{query}”."
+    },
+    "DossierList": {
+        "title": "Editorial features"
+    },
+    "Dossier": {
+        "articles": "Articles in this feature"
+    },
+    "GridList": {
+        "nominations": "Appointments and awards",
+        "seeAll": "See all appointments and awards"
+    },
+    "VerticalList": {
+        "title": "Spotlight on Yaoundé's urban problems",
+        "seeAll": "See all urban problems"
+    },
+    "Problemes": {
+        "title": "Urban problems",
+        "empty": "No problems yet."
+    },
+    "Pagination": {
+        "previous": "Previous page",
+        "next": "Next page"
+    },
+    "About": {
+        "title": "YUSIIP: How does it work?",
+        "intro": "An urban scene where reliable data would be stored in interoperable business information systems for more accessible information. This is the mission of the Platform for the Integration and Interoperability of Yaoundé’s Urban Information Systems (YUSIIP).",
+        "presentation": "YUSIIP is therefore a digital platform that gathers information from multiple, heterogeneous sources in a data warehouse. It is managed by the Private Agency for the Promotion of Urban Planning and Information Technology (APPUI). Its objectives are to:",
+        "objectives": [
+            "Centralize thematic data, statistics and indicators on urban development and planning.",
+            "Provide a very wide audience, including everyone concerned by the city and the development of Decentralized Local Authorities (CTD), with concise and up-to-date information.",
+            "Follow the news (events, standards, statistics, discoveries, innovation, features, research results, etc.) and opportunities (agenda, announcements, studies, markets, etc.) of the urban sector.",
+            "Inform internet users about major urban projects and urban innovations.",
+            "Offer an Electronic Directory for Access to Urban Data (READU) that lists the existing sources of relevant data, in order to maximize access to them and to spare current and potential urban stakeholders from redoing the same work or searching for information already available elsewhere.",
+            "Share data of general interest from public and private actors, and unite their efforts in data management, co-production and/or co-construction of the city.",
+            "Release data under good conditions so that it can be reused."
+        ],
+        "themesIntro": "The platform provides useful information, data and statistics grouped by major themes:",
+        "themes": [
+            {
+                "title": "Urban planning",
+                "text": "Urban stakeholders, Quality of life, Trade, Culture, Demography, Economy, Education and Training, Employment, Facilities, City-making, Land, Housing, Industry, Infrastructure, Dwellings, Mobility and Transport, Mobility, Digital, Heritage, Urban policy, Urban renewal, Resources and Agriculture, Urban risks, Health, Sport, Tourism and Leisure, Urbanization, Roads and utilities, etc.;"
+            },
+            {
+                "title": "Regional planning",
+                "text": "CTD, Decentralization, Sustainable development, Local and regional development, Opening up peripheral areas, Local finance, Public governance, Municipalities, Planning and Regulation, Regional planning policy, Planning projects, Zoning and Land use, etc.;"
+            },
+            {
+                "title": "Environment",
+                "text": "Sanitation, Biodiversity, Climate and resilience, Ecology, Green economy, Circular economy, Waste management, Water management, Energy management, Environmental governance, Urban landscape, PNGE, Environmental protection, Pollution, etc."
+            }
+        ],
+        "collabTitle": "YUSIIP is a collaborative, evolving and open project",
+        "traits": [
+            {
+                "term": "Collaborative",
+                "text": "because the selection of key figures is made in collaboration with public administrations, public and private bodies, companies, CTD, NGOs, associations and other development partners;"
+            },
+            {
+                "term": "Evolving",
+                "text": "because with each version, new indicators, themes, partners and features are added;"
+            },
+            {
+                "term": "Open",
+                "text": "because it is aimed at everyone (citizens, public administrations, public and private bodies, local elected officials, decision-makers, scientists, media, etc.) and offers products that meet their different needs (tables and charts for visualization and comparison, metadata for understanding, etc.). Open also because most of the tools used are free (“Open Source”) and the data is available in machine-readable format."
+            }
+        ],
+        "collabEnd": "Finally, YUSIIP aims to provide a data centralization and monitoring tool for tracking and comparing the evolution of data, and of the phenomena they reflect, across space and time. A complete catalog of indicators and online help are available to the user.",
+        "otherTitle": "Other information provided by the YUSIIP platform",
+        "other1": "Added to this are specific coverages: the municipalities (urban community, urban district councils, and councils of the departments surrounding the Mfoundi department, whose chief town is Yaoundé: Lekié, Mefou-et-Afamba and Mefou-et-Akono) making up “Greater Yaoundé”, the digital landscape of local authorities, urban and territorial stakeholders, key figures, as well as expert contributions through professional clubs such as Local Finance, Decentralization, Local Development, Technicity, Data Gateways, etc.",
+        "other2": "The main visible changes of the new YUSIIP platform concern its richer home page, which showcases more articles and content, enriched and more organized by theme. Data, statistics and other indicators can be viewed at several levels of aggregation (neighborhood, zone, municipality, etc.) and over several time periods. These spatial and temporal levels are selected by the user beforehand. After selection, the corresponding charts, tables and details are updated automatically."
+    },
+    "Keywords": {
+        "title": "Keywords",
+        "items": [
+            "Urban and territorial data (UTD)",
+            "Digital platforms and decision support",
+            "Interoperability of Urban Information Systems (UIS)",
+            "Interoperability of the administration",
+            "Smart governance through an open data ecosystem",
+            "Digital transformation or transition",
+            "Strategy for mobilizing Artificial Intelligence for the development of cities and CTD",
+            "Information and technology watch on urban and territorial development (news, key figures, official texts, studies and research results, etc.)",
+            "Challenges facing cities, Decentralized Local Authorities and the State (social justice, territorial divides, digital revolution, ecological transition, climate change, urban transition, energy transition of cities, training, etc.)",
+            "Electronic data directory",
+            "Territorial intelligence",
+            "Co-production of data and knowledge",
+            "Data sovereignty"
+        ]
+    },
+    "BasicIdea": {
+        "title": "Basic idea",
+        "subtitle": "Putting into practice the results of a Doctorate/PhD thesis in Computer Science and Urban Engineering",
+        "p1": "Our cities are currently characterized by rapid and disorderly urbanization that completely outpaces public planning and management. Our research on this subject since 2001, through stays at the Lorraine Research Laboratory in Computer Science and its Applications (LORIA) in France and at the former Urban Planning Laboratory (LAU) at the National Advanced School of Engineering of Yaoundé (ENSPY), made us discover that this situation can be remedied through the availability of data.",
+        "p2": "The problem is that research, as well as the efforts of public authorities, run up against a major obstacle: the absence or insufficiency of reliable data to change the configuration of cities and make better decisions. Indeed, traditional databases (basic satellite data, unmapped informal neighborhoods, outdated censuses, unusable municipal and regional registers, missing information terminals to capture ground realities that change every week, etc.) and conventional urban systems (hierarchies, procedures, etc.) can no longer meet the challenges linked to the growing complexity of the urban environment, the speed of change and the ever-increasing need to make quick decisions with ever wider implications. As a result, no public service (water, electricity, waste collection, school, sewers, etc.) is deployed effectively there, leaving the population in increased precarity.",
+        "points": [
+            "The solution is to provide relevant and/or evidence-based data to elected officials, local authorities, the government and development partners, allowing them to approach more calmly the complexity of the urban problems facing decision-makers (requirements of sustainable urban development, climate change, ecological transition, digital transformation, etc.).",
+            "The research has delivered a missing, replicable digital platform/infrastructure that can transform urban disorder into a space that is legible, actionable and connected to vital services.",
+            "The research makes concise and up-to-date information available to a very wide audience, including everyone concerned by the city and the CTD. The overall vision given here of urban planning, regional planning and the environment has no equivalent, given the diversity, quality and novelty of the information gathered.",
+            "Combining urban planning and computing to move from urbanization in the literal sense to the urbanization of (urban) Information Systems."
+        ]
+    },
+    "VisitStats": {
+        "online": "Online",
+        "today": "Today",
+        "month": "This month",
+        "year": "This year",
+        "total": "Total"
+    }
+}

@@ -1,0 +1,142 @@
+{
+    "Navbar": {
+        "search": "Rechercher",
+        "follow": "Je m'abonne",
+        "login": "Se connecter",
+        "logout": "Se déconnecter",
+        "seeAll": "{name}"
+    },
+    "Anounces": {
+        "title": "À ne pas manquer",
+        "callTitle": "Appel à candidature pour un ouvrage collectif",
+        "callText": "« Développement urbain et numérique au Cameroun : vers une gouvernance intelligente à travers un écosystème des données ouvertes »",
+        "downloadSummary": "Télécharger le résumé (PDF)",
+        "congressTitle": "Congrès international TIC-VILLE 2027",
+        "congressText": "Digitalisation des villes et territoires : un pas en avant.",
+        "releaseTitle": "Vient de paraître, 2ème édition",
+        "startTitle": "C’est parti !",
+        "startText": "Les données : le cœur d’une gouvernance urbaine efficace."
+    },
+    "Une": {
+        "une": "À la Une"
+    },
+    "ThematicList": {
+        "seeAll": "Toute l'actualité en {thematic} >"
+    },
+    "Actualites": {
+        "all": "Toutes les actualités",
+        "newsIn": "Actualités en {name}",
+        "nominations": "Nominations et distinctions",
+        "empty": "Aucune actualité pour le moment.",
+        "by": "Par",
+        "searchResults": "Résultats pour « {query} »",
+        "noResults": "Aucun article ne correspond à « {query} »."
+    },
+    "DossierList": {
+        "title": "Dossiers de la rédaction"
+    },
+    "Dossier": {
+        "articles": "Articles du dossier"
+    },
+    "GridList": {
+        "nominations": "Nominations et distinctions",
+        "seeAll": "Voir toutes les nominations et distinctions"
+    },
+    "VerticalList": {
+        "title": "Pleins feux sur les problèmes urbains de Yaoundé",
+        "seeAll": "Voir tous les problèmes urbains"
+    },
+    "Problemes": {
+        "title": "Problèmes urbains",
+        "empty": "Aucun problème pour le moment."
+    },
+    "Pagination": {
+        "previous": "Page précédente",
+        "next": "Page suivante"
+    },
+    "About": {
+        "title": "YUSIIP : Comment ça marche ?",
+        "intro": "Une scène urbaine où les données fiables seraient stockées dans des systèmes d’informations métier interopérables pour une information plus accessible. Telle est la mission de la Plateforme d’Intégration et d’Interopérabilité des Systèmes d’information Urbains de Yaoundé (YUSIIP).",
+        "presentation": "YUSIIP se veut donc une plateforme numérique rassemblant les informations de sources multiples et hétérogènes dans un entrepôt de données. Il est géré par l’Agence Privée de Promotion de l’Urbanisme et de l’Informatique (APPUI). Ses objectifs sont de :",
+        "objectives": [
+            "Centraliser les données, statistiques et indicateurs thématiques sur le développement et l’aménagement urbains.",
+            "Mettre à la disposition d’un public très large, incluant toutes les personnes concernées par la ville et le développement des Collectivités Territoriales Décentralisées (CTD), une information synthétique et actualisée.",
+            "Suivre les actualités (événements, normes, statistiques, standards, découvertes, innovation, dossiers, résultats de recherche, etc.) et les opportunités (agenda, annonces, études, marchés, etc.) du secteur urbain.",
+            "Informer les internautes sur les grands projets urbains et les innovations urbaines.",
+            "Proposer un Répertoire Électronique d’Accès aux Données Urbaines (READU) qui renseigne sur les différentes sources de données d’intérêt existantes afin de favoriser au maximum leur accès et d’éviter aux acteurs urbains actuels et potentiels de refaire les mêmes choses ou de rechercher des informations déjà disponibles ailleurs.",
+            "Partager les données d’intérêt général des acteurs publics et privés, et fédérer leurs efforts en matière de gestion des données, de coproduction et/ou de co-construction de la ville.",
+            "Sortir les données dans de bonnes conditions afin qu’elles puissent être réutilisées."
+        ],
+        "themesIntro": "La plateforme fournit des informations utiles, données et statistiques disponibles regroupées par grandes thématiques :",
+        "themes": [
+            {
+                "title": "Urbanisme",
+                "text": "Acteurs urbains, Cadre de vie, Commerce, Culture, Démographie, Economie, Education et Formation, Emploi, Equipements, Fabrique de la ville, Foncier, Habitat, Industrie, Infrastructures, Logement, Mobilité-Transports, Mobilité, Numérique, Patrimoine, Politique de la ville, Renouvellement urbain, Ressources et Agriculture, Risques urbains, Santé, Sport, Tourisme et Loisirs, Urbanisation, Voirie&VRD, etc. ;"
+            },
+            {
+                "title": "Aménagement du territoire",
+                "text": "CTD, Décentralisation, Développement durable, Développement local et régional, Désenclavement des zones périphériques, Finance locale, Gouvernance publique, Municipalités, Planification et Réglementation, Politique d’aménagement du territoire, Projets d’aménagement, Zonage et Occupations des sols, etc. ;"
+            },
+            {
+                "title": "Environnement",
+                "text": "Assainissement, Biodiversité, Climat et résilience, Ecologie, Economie verte, Economie circulaire, Gestion des déchets, Gestion de l’eau, Gestion de l’énergie, Gouvernance environnementale, Paysage urbain, PNGE, Protection de l’environnement, Pollution, etc."
+            }
+        ],
+        "collabTitle": "YUSIIP est un projet collaboratif, évolutif et ouvert",
+        "traits": [
+            {
+                "term": "Collaboratif",
+                "text": "car, la sélection des chiffres clés se fait en collaboration avec les administrations publiques, les organismes publics et privés, les entreprises, les CTD, les ONG, les associations et autres partenaires au développement ;"
+            },
+            {
+                "term": "Evolutif",
+                "text": "car, à chaque version, de nouveaux indicateurs, thématiques, partenaires et fonctionnalités s’ajoutent ;"
+            },
+            {
+                "term": "Ouvert",
+                "text": "parce qu’elle s’adresse à tous (citoyens, administrations publiques, organismes publics et privés, élus locaux, décideurs, scientifiques, médias, etc.) en proposant des produits qui répondent à leurs différents besoins (des tableaux et graphiques pour la visualisation et comparaison, les métadonnées pour la compréhension, etc.). Ouvert aussi parce que la plupart des outils utilisés sont libres (« Open Source ») et que les données sont disponibles en format lisible par machine."
+            }
+        ],
+        "collabEnd": "Enfin, YUSIIP vise à offrir un outil de centralisation des données et de monitoring permettant de suivre et de comparer les évolutions des données et des phénomènes qu’ils reflètent dans l’espace et dans le temps. Un catalogue complet des indicateurs et une aide en ligne sont mis à disposition de l’utilisateur.",
+        "otherTitle": "Autres informations fournies par la plateforme YUSIIP",
+        "other1": "À cela s’ajoutent les couvertures spécifiques : les municipalités (communauté urbaine, communes urbaines d’arrondissement, communes des départements entourant le département du Mfoundi dont le chef-lieu est Yaoundé – Lekié, Mefou-et-Afamba et Mefou-et-Akono) constituant le « Grand Yaoundé », le numérique des collectivités territoriales, les acteurs urbains et territoriaux, les chiffres clés, ainsi que les contributions des experts à travers des clubs métiers tels les Finances locales, la Décentralisation, le Développement local, Technicité, Portes de données, etc.",
+        "other2": "Les principaux changements visibles de la nouvelle plateforme YUSIIP concernent sa page d’accueil plus fournie, afin de mettre en avant davantage d’articles et contenus, enrichis et davantage thématisés. Les données, statistiques et autres indicateurs sont consultables selon plusieurs niveaux d’agrégation (quartier, zone, commune, etc.) et en plusieurs périodes de temps. Ces niveaux spatiaux et temporels sont sélectionnés par l’utilisateur préalablement. Après sélection, les graphiques, les tableaux et les détails correspondants sont automatiquement mis à jour."
+    },
+    "Keywords": {
+        "title": "Mots clés",
+        "items": [
+            "Données urbaines et territoriales (DUT)",
+            "Plateformes numériques et aide à la décision",
+            "Interopérabilité des Systèmes d’Information Urbains (SIU)",
+            "Interopérabilité de l’administration",
+            "Gouvernance intelligente à travers un écosystème des données ouvertes",
+            "Transformation ou transition numérique",
+            "Stratégie de mobilisation de l’Intelligence Artificielle pour le développement des villes et des CTD",
+            "Veille informationnelle et technologique sur le développement urbain et des territoires (actualités, chiffres clés, textes officiels, études et résultats de recherche, etc.)",
+            "Défis des villes, des Collectivités Territoriales Décentralisées et l’Etat (justice sociale, fractures territoriales, révolution numérique, transition écologique, changement climatique, transition urbaine, transition énergétique des villes, formation, etc.)",
+            "Répertoire électronique des données",
+            "Intelligence territoriale",
+            "Co-production des données et des connaissances",
+            "Souveraineté des données"
+        ]
+    },
+    "BasicIdea": {
+        "title": "Idée de base",
+        "subtitle": "Matérialisation des résultats d’une thèse de Doctorat/PhD en Informatique et en Génie Urbain",
+        "p1": "Nos villes sont actuellement caractérisées par une urbanisation rapide et désordonnée qui devance totalement la planification et la gestion publiques. Nos recherches sur cette thématique depuis 2001, à travers des séjours au Laboratoire Lorrain de Recherche en Informatique et ses Applications (LORIA) en France et à l’ex-Laboratoire Aménagement Urbain (LAU), à l’Ecole Nationale Supérieure Polytechnique de Yaoundé (ENSPY), nous ont fait découvrir la possibilité de pallier à cette situation grâce à la disponibilité des données.",
+        "p2": "Le problème est que la recherche ainsi que les efforts des Pouvoirs Publics se heurtent à un obstacle majeur : l’absence/insuffisance des données fiables pour modifier la configuration des villes et pour prendre de meilleures décisions. En effet, les bases de données traditionnelles (données satellitaires basiques, quartiers informels non cartographiés, recensements obsolètes, registres municipaux et régionaux inutilisables, des bornes d’information absentes pour capturer la réalité du terrain qui change chaque semaine, etc.) et les systèmes urbains classiques (hiérarchies, procédures, etc.) ne peuvent plus relever les défis liés à la complexité croissante du milieu urbain, à la rapidité du changement et au besoin toujours plus croissant de prendre rapidement des décisions aux implications de plus en plus vastes. En conséquence, aucun service public (eau, électricité, ramassage des déchets, école, égouts, etc.) n’y est déployé efficacement, laissant la population dans une précarité accrue.",
+        "points": [
+            "La solution est de fournir des données pertinentes et/ou probantes aux élus, autorités locales, au gouvernement et aux partenaires au développement, leur permettant d’aborder plus sereinement la complexité des problèmes urbains qui se posent aux décideurs (injonctions du développement urbain durable, le changement climatique, transition écologique, transformation numérique, etc.).",
+            "La recherche a fourni une plateforme/infrastructure numérique manquante duplicable, pouvant permettre la transformation du désordre urbain en un espace lisible, actionnable et raccordé aux services vitaux.",
+            "La recherche met à la disposition d’un public très large, incluant toutes les personnes concernées par la ville et les CTD, une information synthétique et actualisée. La vision d’ensemble qui est ici donnée de l’urbanisme, de l’aménagement du territoire et de l’environnement n’a pas d’équivalent, par la diversité, la qualité et la nouveauté des informations rassemblées.",
+            "L’association de l’urbanisme et de l’informatique pour passer de l’urbanisation au sens propre à l’urbanisation des Systèmes d’Information (urbains)."
+        ]
+    },
+    "VisitStats": {
+        "online": "En ligne",
+        "today": "Aujourd'hui",
+        "month": "Ce mois",
+        "year": "Cette année",
+        "total": "Total"
+    }
+}
