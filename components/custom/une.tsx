@@ -33,9 +33,9 @@ const Une = ({ className, items = [] }: UneProps) => {
 
   return (
     <div className={`${className ?? ''}`}>
-      <div className='py-10 flex flex-col gap-8'>
-        <Separator className='data-[orientation=horizontal]:h-0.5 bg-primary' />
-        <h3>{t('une')}</h3>
+      <Separator className='data-[orientation=horizontal]:h-0.5 bg-primary mt-10' />
+      <div className='pb-10 pt-2 flex flex-col gap-5'>
+        <h3 className='font-display uppercase'>{t('une')}</h3>
 
         {/* PREMIERE UNE : image a gauche, titre a droite */}
         {first && (

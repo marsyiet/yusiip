@@ -33,7 +33,7 @@ const ThematicFeature = ({
     <div className={`${className ?? ''}`}>
       <div className='flex flex-col gap-2'>
         <Separator className='data-[orientation=horizontal]:h-0.5 bg-primary' />
-        <h3 className='pb-5'>{thematic.title}</h3>
+        <h3 className='pb-5 font-display uppercase'>{thematic.title}</h3>
 
         <div className='flex flex-col gap-8'>
           {/* PREMIERE ACTU : image a gauche, titre a droite */}

@@ -34,7 +34,7 @@ const ThematicList = ({
     <div className={`${className ?? ''}`}>
       <div className='flex flex-col gap-2'>
         <Separator className='data-[orientation=horizontal]:h-0.5 bg-primary' />
-        <h3 className='pb-5'>{thematic.title}</h3>
+        <h3 className='pb-5 font-display uppercase'>{thematic.title}</h3>
 
         <div className='grid gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-4'>
           {items.map((item) => (

@@ -41,7 +41,7 @@ const GridList = ({
         {title && (
           <>
             <Separator className='data-[orientation=horizontal]:h-0.5 bg-primary' />
-            <h3 className='pb-5'>{title}</h3>
+            <h3 className='pb-5 font-display uppercase'>{title}</h3>
           </>
         )}
 
@@ -66,7 +66,7 @@ const GridList = ({
                 <img
                   src={item.image}
                   alt={item.title}
-                  className='aspect-[4/3] w-full object-cover'
+                  className='aspect-[5/3] w-full object-cover'
                 />
               </Link>
             </div>

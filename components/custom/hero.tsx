@@ -132,7 +132,7 @@ const Hero = () => {
 
   return (
     <section className='w-full'>
-      <MinWidthWrapper className='bg-background'>
+      <MinWidthWrapper className='bg-background px-0! sm:px-4! md:px-8!'>
         <div
           className='relative w-full overflow-hidden bg-black'
           onMouseEnter={() => setPaused(true)}

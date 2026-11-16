@@ -16,7 +16,7 @@ const VerticalList = ({ className, problems = [] }: VerticalListProps) => {
 
     return (
         <div className={`flex flex-col gap-5 ${className ?? ''}`}>
-            <h3>{t('title')}</h3>
+            <h3 className='font-display uppercase'>{t('title')}</h3>
 
             {problems.map((problem, i) => {
                 const href = `/problemes/${problem.documentId}`
@@ -38,7 +38,7 @@ const VerticalList = ({ className, problems = [] }: VerticalListProps) => {
                                 <img
                                     src={image}
                                     alt={problem.title}
-                                    className='aspect-[4/3] w-full object-cover'
+                                    className='aspect-[5/3] w-full object-cover'
                                 />
                             </Link>
 

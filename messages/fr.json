@@ -36,11 +36,12 @@
         "title": "Dossiers de la rédaction"
     },
     "Dossier": {
+        "title": "Dossier",
         "articles": "Articles du dossier"
     },
     "GridList": {
         "nominations": "Nominations et distinctions",
-        "seeAll": "Voir toutes les nominations et distinctions"
+        "seeAll": "Voir toutes les nominations et distinctions >"
     },
     "VerticalList": {
         "title": "Pleins feux sur les problèmes urbains de Yaoundé",

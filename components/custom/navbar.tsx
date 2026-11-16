@@ -1,9 +1,8 @@
 "use client"
 
 import React, { useEffect, useRef, useState } from 'react'
-import Link from 'next/link'
-import { useRouter } from 'next/navigation'
 import { useLocale, useTranslations } from 'next-intl'
+import { Link, useRouter } from '@/i18n/navigation'
 import { Search, ChevronDown, Menu, X } from 'lucide-react'
 import gsap from 'gsap'
 import MaxWidthWrapper from './max-width-wrapper'
@@ -387,7 +386,7 @@ const Navbar = ({ thematics = [] }: NavbarProps) => {
           </div>
 
           <div className='flex shrink-0 items-center gap-3'>
-            <Button className='bg-brand-secondary'>
+            <Button className='bg-brand-secondary font-bold cursor-pointer'>
               {t('follow')}
             </Button>
 

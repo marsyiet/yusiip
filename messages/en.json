@@ -36,11 +36,12 @@
         "title": "Editorial features"
     },
     "Dossier": {
+        "title": "Editorial feature",
         "articles": "Articles in this feature"
     },
     "GridList": {
         "nominations": "Appointments and awards",
-        "seeAll": "See all appointments and awards"
+        "seeAll": "See all appointments and awards >"
     },
     "VerticalList": {
         "title": "Spotlight on Yaoundé's urban problems",

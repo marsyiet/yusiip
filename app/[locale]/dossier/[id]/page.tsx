@@ -2,6 +2,7 @@ import Footer from "@/components/custom/footer";
 import MinWidthWrapper from "@/components/custom/min-width-wrapper";
 import Navbar from "@/components/custom/navbar";
 import RichBlocks from "@/components/custom/rich-blocks";
+import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
 import {
   articleExcerpt,
@@ -48,6 +49,7 @@ export default async function DossierPage({ params }: Props) {
 
       <MinWidthWrapper className="grid grid-cols-1 lg:grid-cols-12 gap-10 bg-background py-12">
         <div className="lg:col-span-8 flex flex-col gap-8">
+          <Badge className="bg-brand uppercase font-semibold">{t("title")}</Badge>
           <h1>{feature.title}</h1>
 
           {cover && (

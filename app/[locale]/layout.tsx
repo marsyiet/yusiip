@@ -1,6 +1,6 @@
 import "../globals.css";
 import type { Metadata } from "next";
-import { Public_Sans, Literata, Geist_Mono } from "next/font/google";
+import { Public_Sans, Literata, Special_Gothic_Condensed_One, Geist_Mono, Pirata_One  } from "next/font/google";
 import { routing } from "@/i18n/routing";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { notFound } from "next/navigation";
@@ -20,6 +20,16 @@ const inter = Public_Sans({
 const merriweather = Literata({
   subsets: ["latin"],
   variable: "--font-merriweather",
+});
+
+const oswald = Special_Gothic_Condensed_One({
+  weight: "400",
+  variable: "--font-oswald",
+});
+
+const pirata = Pirata_One ({
+  weight: "400",
+  variable: "--font-pirata",
 });
 
 const geistMono = Geist_Mono({
@@ -48,7 +58,9 @@ export default async function RootLayout({ children, params }: Props) {
         "font-sans",
         inter.variable,
         merriweather.variable,
-        geistMono.variable
+        oswald.variable,
+        geistMono.variable,
+        pirata.variable
       )}
     >
       <body className="min-h-full flex flex-col">

@@ -5,6 +5,7 @@ import GridList from "@/components/custom/grid-list";
 import Hero from "@/components/custom/hero";
 import MinWidthWrapper from "@/components/custom/min-width-wrapper";
 import Navbar from "@/components/custom/navbar";
+import SubFeature from "@/components/custom/sub-feature";
 import ThematicFeature from "@/components/custom/thematic-feature";
 import ThematicList from "@/components/custom/thematic-list";
 import Une, { type UneItem } from "@/components/custom/une";
@@ -75,7 +76,7 @@ export default async function Home() {
         filters: { "sub_theme.documentId": numerique.documentId },
         sort: ["publishedAt:desc"],
         populate: ["cover", "sub_theme.thematic"],
-        pageSize: 5,
+        pageSize: 4,
       })
     ).data.map(toItem)
     : [];
@@ -83,7 +84,7 @@ export default async function Home() {
   const { data: problems } = await getLatestProblems(locale, 9);
 
   const t = await getTranslations("GridList");
-  const { data: nominations } = await getNominationArticles(locale, 6);
+  const { data: nominations } = await getNominationArticles(locale, 4);
 
   return (
     <main className="relative">
@@ -91,7 +92,7 @@ export default async function Home() {
       <Hero />
       <MinWidthWrapper className="grid grid-cols-1 lg:grid-cols-14 gap-10 bg-background">
         <Une className="lg:col-span-10" items={articles.map(toItem)} />
-        <div className="lg:col-span-4 flex flex-col gap-8">
+        <div className="lg:col-span-4 flex flex-col gap-2">
           <Anounces />
           <Separator className='data-[orientation=horizontal]:h-0.5 bg-primary' />
           <div className="h-full mb-12">
@@ -106,19 +107,16 @@ export default async function Home() {
 
         <DossierList items={dossierItems} />
 
-        <div className="grid grid-cols-1 lg:grid-cols-14 gap-10 bg-background">
-          <div className="lg:col-span-10">
-            {numerique && (
-              <ThematicFeature
-                thematic={numerique}
-                items={numeriqueItems}
-                filterParam="sous-theme"
-              />
-            )}
-          </div>
-          <div className="lg:col-span-4 bg-muted">
-          </div>
+        <div className="lg:col-span-10">
+          {numerique && (
+            <SubFeature
+              thematic={numerique}
+              items={numeriqueItems}
+              filterParam="sous-theme"
+            />
+          )}
         </div>
+
         <GridList
           title={t("nominations")}
           items={nominations.map(toItem)}

@@ -24,7 +24,7 @@ const DossierList = ({ className, items = [] }: DossierListProps) => {
     <div className={`${className ?? ''}`}>
       <div className='flex flex-col gap-2'>
         <Separator className='data-[orientation=horizontal]:h-0.5 bg-primary' />
-        <h3 className='pb-5'>{t('title')}</h3>
+        <h2 className='pb-5 font-scrib text-neutral-700'>{t('title')}</h2>
 
         <div className='grid gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-4'>
           {items.map((item) => (
