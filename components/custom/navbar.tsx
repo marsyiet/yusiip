@@ -387,7 +387,7 @@ const Navbar = ({ thematics = [] }: NavbarProps) => {
           </div>
 
           <div className='flex shrink-0 items-center gap-3'>
-            <Button className='bg-brand'>
+            <Button className='bg-brand-secondary'>
               {t('follow')}
             </Button>
 

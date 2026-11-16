@@ -54,7 +54,7 @@ const renderBlock = (block: ArticleBlock) => {
   switch (block.__component) {
     case "shared.rich-text":
       return (
-        <div key={`${block.__component}-${block.id}`} className="flex flex-col text-justify gap-5">
+        <div key={`${block.__component}-${block.id}`} className="flex flex-col gap-5">
           <ReactMarkdown components={markdownComponents}>{block.body}</ReactMarkdown>
         </div>
       );

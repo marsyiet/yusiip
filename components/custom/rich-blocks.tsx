@@ -5,7 +5,7 @@ import { BlocksRenderer, type BlocksContent } from '@strapi/blocks-react-rendere
 
 const RichBlocks = ({ content }: { content: BlocksContent }) => {
   return (
-    <div className='flex flex-col gap-5 text-justify'>
+    <div className='flex flex-col gap-5'>
       <BlocksRenderer
         content={content}
         blocks={{

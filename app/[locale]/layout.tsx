@@ -1,6 +1,6 @@
 import "../globals.css";
 import type { Metadata } from "next";
-import { Inter, Literata, Geist_Mono } from "next/font/google";
+import { Public_Sans, Literata, Geist_Mono } from "next/font/google";
 import { routing } from "@/i18n/routing";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { notFound } from "next/navigation";
@@ -12,7 +12,7 @@ type Props = {
   params: Promise<{ locale: string }>;
 };
 
-const inter = Inter({
+const inter = Public_Sans({
   subsets: ["latin"],
   variable: "--font-inter",
 });
