@@ -8,7 +8,7 @@ import gsap from 'gsap'
 import MaxWidthWrapper from './max-width-wrapper'
 import LanguageSwitcher from './language-switcher'
 import { Links } from '@/data/navbar'
-import { Button } from '../ui/button'
+import { Button, buttonVariants } from '../ui/button'
 import type { Thematic } from '@/lib/strapi'
 
 interface NavbarProps {
@@ -20,12 +20,12 @@ const extraLinks: {
   href: string
   external?: boolean
 }[] = [
-  { label: { fr: 'Données', en: 'Data' }, href: '/donnees' },
-  { label: { fr: 'Chiffres clés', en: 'Key figures' }, href: '/chiffres-cles' },
-  { label: { fr: 'Acteurs', en: 'Stakeholders' }, href: '/acteurs' },
-  { label: { fr: 'Contact', en: 'Contact' }, href: '/contact' },
-  { label: { fr: 'Archives', en: 'Archives' }, href: 'https://archives.yusiip.cm/', external: true },
-]
+    { label: { fr: 'Données', en: 'Data' }, href: '/donnees' },
+    { label: { fr: 'Chiffres clés', en: 'Key figures' }, href: '/chiffres-cles' },
+    { label: { fr: 'Acteurs', en: 'Stakeholders' }, href: '/acteurs' },
+    { label: { fr: 'Contact', en: 'Contact' }, href: '/contact' },
+    { label: { fr: 'Archives', en: 'Archives' }, href: 'https://archives.yusiip.cm/', external: true },
+  ]
 
 const thematicHref = (documentId: string) => `/actualites?thematique=${documentId}`
 const subThemeHref = (documentId: string) => `/actualites?sous-theme=${documentId}`
@@ -173,7 +173,7 @@ const Navbar = ({ thematics = [] }: NavbarProps) => {
         <MaxWidthWrapper className='flex h-12 items-center justify-between gap-5'>
 
           {/* MENUS DESKTOP */}
-          <div className='hidden h-full items-center gap-7 md:flex'>
+          <div className='hidden h-full items-center gap-7 lg:flex'>
             {Links.map((link) => (
               <div key={link.fr} className='group relative flex h-full items-center'>
                 <span className='flex cursor-pointer items-center gap-1 text-xs font-medium text-foreground transition-colors hover:text-primary'>
@@ -201,7 +201,7 @@ const Navbar = ({ thematics = [] }: NavbarProps) => {
           </div>
 
           {/* ACTIONS DESKTOP */}
-          <div className='ml-auto hidden items-center gap-4 md:flex'>
+          <div className='ml-auto hidden items-center gap-4 lg:flex'>
             <SearchForm
               placeholder={t('search')}
               iconSize={14}
@@ -212,15 +212,15 @@ const Navbar = ({ thematics = [] }: NavbarProps) => {
             <LanguageSwitcher />
 
             <Link
-              href='/login'
-              className='border border-border px-3 py-1.5 text-xs font-medium text-foreground transition-colors hover:bg-muted'
+              href="/#"
+              className={`${buttonVariants({ variant: 'outline', size: 'sm' })} border border-border px-3 py-1.5 text-xs font-medium text-foreground transition-colors hover:bg-muted`}
             >
               {t('login')}
             </Link>
           </div>
 
           {/* ACTIONS MOBILE */}
-          <div className='ml-auto flex items-center gap-4 md:hidden'>
+          <div className='ml-auto flex items-center gap-4 lg:hidden'>
             <LanguageSwitcher />
 
             <button
@@ -238,7 +238,7 @@ const Navbar = ({ thematics = [] }: NavbarProps) => {
 
         {/* MOBILE MENU */}
         {mobileOpen && (
-          <div className='border-t border-border bg-background md:hidden'>
+          <div className='border-t border-border bg-background lg:hidden'>
             <MaxWidthWrapper className='py-4'>
 
               {/* RECHERCHE */}
@@ -356,7 +356,7 @@ const Navbar = ({ thematics = [] }: NavbarProps) => {
               {rendered && (
                 <div
                   ref={panelRef}
-                  className='dark absolute inset-x-0 top-full z-50 h-64 overflow-y-auto bg-slate-800 text-foreground'
+                  className='dark absolute inset-x-0 top-full z-50 pb-10 bg-slate-800 text-foreground'
                 >
                   <div className='grid grid-cols-2 content-start gap-x-8 px-6 py-4 xl:grid-cols-4'>
                     <Link
