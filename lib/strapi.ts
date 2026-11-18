@@ -66,6 +66,7 @@ export interface Article extends StrapiBase {
   une: boolean;
   first: boolean;
   nomination: boolean;
+  interview: boolean;
   legend: string | null;
   cover: StrapiMedia | null;
   sub_theme?: SubTheme;

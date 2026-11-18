@@ -2,6 +2,7 @@ import React from 'react'
 import Link from 'next/link'
 import { Separator } from '../ui/separator'
 import type { UneItem } from './une'
+import Tags from './tags'
 
 interface GridListProps {
   className?: string
@@ -12,18 +13,6 @@ interface GridListProps {
   linkLabel?: string
 }
 
-const Tags = ({ thematic, subTheme }: { thematic: string; subTheme: string }) => (
-  <div className='flex flex-wrap items-center gap-2'>
-    {thematic && (
-      <span className='dark bg-background/80 px-2 py-1 text-xs font-medium text-foreground'>
-        {thematic}
-      </span>
-    )}
-    {subTheme && (
-      <span className='text-xs text-muted-foreground'>{subTheme}</span>
-    )}
-  </div>
-)
 
 const GridList = ({
   className,

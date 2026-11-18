@@ -6,6 +6,8 @@ import VisitStats from './visit-stats'
 
 type L = { fr: string; en: string }
 
+const COUNTER_ID = '1532342680'
+
 const about: { label: L; href: string; external?: boolean }[] = [
   { label: { fr: 'À propos', en: 'About' }, href: '/a-propos' },
   { label: { fr: 'Données', en: 'Data' }, href: '/donnees' },
@@ -66,6 +68,7 @@ const text = {
   agencies: { fr: 'Agences', en: 'Agencies' },
   councils: { fr: 'Collectivités', en: 'Local authorities' },
   stats: { fr: 'Statistiques', en: 'Statistics' },
+  visitorsMap: { fr: 'Carte des visiteurs', en: 'Visitors map' },
   rights: { fr: 'Tous droits réservés.', en: 'All rights reserved.' },
   top: { fr: 'Haut de page', en: 'Back to top' },
 }
@@ -142,11 +145,18 @@ const Footer = () => {
           {/* STATISTIQUES */}
           <div>
             <Heading>{text.stats[locale]}</Heading>
-            <img
-              src="/images/world.svg"
-              alt=""
-              className="mb-5 w-full brand"
-            />
+            <a
+              href={`https://24counter.com/vmap/${COUNTER_ID}/`}
+              target='_blank'
+              rel='noopener noreferrer'
+              className='mb-5 block'
+            >
+              <img
+                src={`https://24counter.com/map/view.php?type=180&id=${COUNTER_ID}`}
+                alt={text.visitorsMap[locale]}
+                className='h-auto w-full max-w-[180px]'
+              />
+            </a>
             <div className='mt-6'>
               <VisitStats />
             </div>

@@ -2,6 +2,7 @@ import React from 'react'
 import Link from 'next/link'
 import { Separator } from '../ui/separator'
 import { useTranslations } from 'next-intl'
+import Tags from './tags'
 
 export interface UneItem {
   id: string | number
@@ -10,6 +11,7 @@ export interface UneItem {
   thematic: string
   subTheme: string
   href: string
+  interview: boolean
 }
 
 interface UneProps {
@@ -17,19 +19,11 @@ interface UneProps {
   items?: UneItem[]
 }
 
-const Tags = ({ thematic, subTheme }: { thematic: string; subTheme: string }) => (
-  <div className='flex items-center gap-2'>
-    <span className='dark bg-background/80 text-foreground px-2 py-1 text-sm'>
-      {thematic}
-    </span>
-    <span className='text-sm text-muted-foreground'>{subTheme}</span>
-  </div>
-)
-
 const Une = ({ className, items = [] }: UneProps) => {
   const [first, ...others] = items
   const rest = others.slice(0, 14)
   const t = useTranslations('Une')
+  
 
   return (
     <div className={`${className ?? ''}`}>
@@ -48,7 +42,7 @@ const Une = ({ className, items = [] }: UneProps) => {
               />
             </Link>
             <div className='flex flex-col gap-4'>
-              <Tags thematic={first.thematic} subTheme={first.subTheme} />
+              <Tags thematic={first.thematic} subTheme={first.subTheme} interview={first.interview} />
               <h3>
                 <Link href={first.href} className='hover:underline'>
                   {first.title}
@@ -73,7 +67,7 @@ const Une = ({ className, items = [] }: UneProps) => {
                     className='aspect-[6/4] w-full object-cover'
                   />
                 </Link>
-                <Tags thematic={item.thematic} subTheme={item.subTheme} />
+                <Tags thematic={item.thematic} subTheme={item.subTheme} interview={item.interview} />
                 <h4>
                   <Link href={item.href} className='hover:underline'>
                     {item.title}

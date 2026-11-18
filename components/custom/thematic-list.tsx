@@ -4,6 +4,7 @@ import { useTranslations } from 'next-intl'
 import type { Thematic } from '@/lib/strapi'
 import type { UneItem } from './une'
 import { Separator } from '../ui/separator'
+import Tags from './tags'
 
 interface ThematicListProps {
   className?: string
@@ -13,11 +14,6 @@ interface ThematicListProps {
   showLink?: boolean
 }
 
-const Tags = ({ thematic, subTheme }: { thematic: string; subTheme: string }) => (
-  <div className='flex items-center gap-2'>
-    <span className='text-sm text-muted-foreground'>{subTheme}</span>
-  </div>
-)
 
 const ThematicList = ({
   className,
@@ -46,7 +42,7 @@ const ThematicList = ({
                   className='aspect-6/4 w-full object-cover'
                 />
               </Link>
-              <Tags thematic={item.thematic} subTheme={item.subTheme} />
+              <Tags subTheme={item.subTheme} interview={item.interview} />
               <h4>
                 <Link href={item.href} className='hover:underline'>
                   {item.title}

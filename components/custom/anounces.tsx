@@ -12,7 +12,7 @@ const Anounces = ({ className }: { className?: string }) => {
             <div className={cn('pb-10 pt-2 flex flex-col gap-5', className)}>
 
                 <div className='flex items-center gap-2'>
-                    <div className='bg-brand w-4 h-4 rounded-full animate-pulse'></div>
+                    <div className='bg-brand w-4 h-4 animate-pulse'></div>
                     <h3 className='font-display uppercase'>{t('title')}</h3>
                 </div>
 

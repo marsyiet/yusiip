@@ -31,6 +31,7 @@ const toItem = (a: Article): UneItem => ({
   thematic: a.sub_theme?.thematic?.title ?? "",
   subTheme: a.sub_theme?.title ?? "",
   href: `/article/${a.slug}`,
+  interview: a.interview,
 });
 
 export default async function Home() {
