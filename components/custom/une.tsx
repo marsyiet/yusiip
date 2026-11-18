@@ -43,11 +43,11 @@ const Une = ({ className, items = [] }: UneProps) => {
             </Link>
             <div className='flex flex-col gap-4'>
               <Tags thematic={first.thematic} subTheme={first.subTheme} interview={first.interview} />
-              <h3>
+              <h2>
                 <Link href={first.href} className='hover:underline'>
                   {first.title}
                 </Link>
-              </h3>
+              </h2>
             </div>
           </div>
         )}
