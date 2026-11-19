@@ -302,7 +302,7 @@ const Navbar = ({ thematics = [] }: NavbarProps) => {
           <div className='hidden h-16 min-w-0 lg:block'>
             <div ref={containerRef} className='relative h-full'>
               {/* LISTE SCROLLABLE (scrollbar masquee) */}
-              <div className='flex h-full items-center gap-10 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden'>
+              <div className='flex h-full items-center gap-5 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden'>
                 {thematics.map((thematic) => {
                   const subThemes = thematic.sub_themes ?? []
                   const isActive = activeThematic === thematic.documentId
