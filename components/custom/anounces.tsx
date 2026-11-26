@@ -38,7 +38,7 @@ const Anounces = ({ className }: { className?: string }) => {
                     <div>
                         <img src="/images/polytech.avif" alt="" className='w-full' />
                     </div>
-                    <a className="hover:underline">
+                    <a className="hover:underline" href="https://tic-ville.vercel.app" target="_blank">
                         <p className='cursor-pointer text-sm text-muted-foreground'>
                             {t('congressText')}
                         </p>

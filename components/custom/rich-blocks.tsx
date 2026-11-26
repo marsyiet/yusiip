@@ -10,7 +10,7 @@ const RichBlocks = ({ content }: { content: BlocksContent }) => {
         content={content}
         blocks={{
           paragraph: ({ children }) => (
-            <p className='text-lg font-serif text-neutral-700 leading-8'>{children}</p>
+            <p className='text-lg font-serif text-neutral-800 text-justify leading-8'>{children}</p>
           ),
           heading: ({ children, level }) =>
             React.createElement(`h${level}`, { className: 'pt-4' }, children),
