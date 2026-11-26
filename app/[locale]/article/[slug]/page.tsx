@@ -32,7 +32,7 @@ const toItem = (a: Article): UneItem => ({
 });
 
 const markdownComponents: Components = {
-  p: ({ children }) => <p className="text-lg font-serif text-neutral-700 leading-8">{children}</p>,
+  p: ({ children }) => <p className="text-lg font-serif text-neutral-800 text-justify leading-8">{children}</p>,
   h2: ({ children }) => <h2 className="pt-4">{children}</h2>,
   h3: ({ children }) => <h3 className="pt-2">{children}</h3>,
   a: ({ href, children }) => (

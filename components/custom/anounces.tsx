@@ -52,7 +52,7 @@ const Anounces = ({ className }: { className?: string }) => {
                     <div className='border border-border'>
                         <img src="/images/livre.jpg" alt="" className='w-full' />
                     </div>
-                    <a className="text-sm text-brand font-semibold hover:underline" href="/documents/Ayissi_Livre2_20072026.pdf" download>
+                    <a className="text-sm text-brand font-semibold hover:underline" href="/documents/LivreDéveloppementetAménagementurbainsauCameroun2.pdf" download>
                         {t('downloadSummary')}
                     </a>
                 </div>
