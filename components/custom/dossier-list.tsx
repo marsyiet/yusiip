@@ -13,9 +13,14 @@ export interface DossierItem {
 interface DossierListProps {
   className?: string
   items?: DossierItem[]
+  href?: string
 }
 
-const DossierList = ({ className, items = [] }: DossierListProps) => {
+const DossierList = ({
+  className,
+  items = [],
+  href = '/dossiers',
+}: DossierListProps) => {
   const t = useTranslations('DossierList')
 
   if (items.length === 0) return null
@@ -43,6 +48,15 @@ const DossierList = ({ className, items = [] }: DossierListProps) => {
               </h4>
             </div>
           ))}
+        </div>
+
+        <div className='pt-5 text-center'>
+          <Link
+            href={href}
+            className='font-semibold text-brand text-sm hover:underline'
+          >
+            {t('seeAll')}
+          </Link>
         </div>
       </div>
     </div>

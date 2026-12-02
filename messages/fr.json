@@ -33,7 +33,8 @@
         "noResults": "Aucun article ne correspond à « {query} »."
     },
     "DossierList": {
-        "title": "Dossiers de la rédaction"
+        "title": "Dossiers de la rédaction",
+        "seeAll": "Voir tous les dossiers"
     },
     "Dossier": {
         "title": "Dossier",

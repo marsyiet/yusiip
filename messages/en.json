@@ -33,7 +33,8 @@
         "noResults": "No article matches “{query}”."
     },
     "DossierList": {
-        "title": "Editorial features"
+        "title": "Editorial features",
+        "seeAll": "Voir tous les dossiers"
     },
     "Dossier": {
         "title": "Editorial feature",
