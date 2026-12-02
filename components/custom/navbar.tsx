@@ -173,7 +173,7 @@ const Navbar = ({ thematics = [] }: NavbarProps) => {
         <MaxWidthWrapper className='flex h-12 items-center justify-between gap-5'>
 
           {/* MENUS DESKTOP */}
-          <div className='hidden h-full items-center gap-7 lg:flex'>
+          <div className='hidden h-full items-center gap-8 lg:flex'>
             {Links.map((link) => (
               <div key={link.fr} className='group relative flex h-full items-center'>
                 <span className='flex cursor-pointer items-center gap-1 text-xs font-medium text-foreground transition-colors hover:text-primary'>
@@ -302,7 +302,7 @@ const Navbar = ({ thematics = [] }: NavbarProps) => {
           <div className='hidden h-16 min-w-0 lg:block'>
             <div ref={containerRef} className='relative h-full'>
               {/* LISTE SCROLLABLE (scrollbar masquee) */}
-              <div className='flex h-full items-center gap-5 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden'>
+              <div className='flex h-full items-center gap-8 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden'>
                 {thematics.map((thematic) => {
                   const subThemes = thematic.sub_themes ?? []
                   const isActive = activeThematic === thematic.documentId

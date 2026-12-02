@@ -6,6 +6,7 @@ import Hero from "@/components/custom/hero";
 import MinWidthWrapper from "@/components/custom/min-width-wrapper";
 import Navbar from "@/components/custom/navbar";
 import SubFeature from "@/components/custom/sub-feature";
+import SubFeature2 from "@/components/custom/sub-feature-2";
 import ThematicFeature from "@/components/custom/thematic-feature";
 import ThematicList from "@/components/custom/thematic-list";
 import Une, { type UneItem } from "@/components/custom/une";
@@ -63,24 +64,31 @@ export default async function Home() {
     href: `/dossier/${f.documentId}`,
   }));
 
-  // Sous-thématique Numérique, retrouvée parmi celles des thématiques
-  const numerique = thematics
-    .flatMap((t) => t.sub_themes ?? [])
-    .find((s) =>
-      ["numérique", "numerique", "digital"].includes(s.title.trim().toLowerCase())
-    );
+  const allSubThemes = thematics.flatMap((t) => t.sub_themes ?? []);
 
-  const numeriqueItems = numerique
-    ? (
+  const findSubTheme = (names: string[]) =>
+    allSubThemes.find((s) => names.includes(s.title.trim().toLowerCase()));
+
+  const getSubThemeItems = async (documentId: string) =>
+    (
       await getArticles({
         locale,
-        filters: { "sub_theme.documentId": numerique.documentId },
+        filters: { "sub_theme.documentId": documentId },
         sort: ["publishedAt:desc"],
         populate: ["cover", "sub_theme.thematic"],
         pageSize: 4,
       })
-    ).data.map(toItem)
+    ).data.map(toItem);
+
+  // Sous-thématique Numérique
+  const numerique = findSubTheme(["numérique", "numerique", "digital"]);
+  const numeriqueItems = numerique
+    ? await getSubThemeItems(numerique.documentId)
     : [];
+
+  // Deuxième sous-thématique : remplace "culture" par le titre voulu
+  const sport = findSubTheme(["sport"]);
+  const sportItems = sport ? await getSubThemeItems(sport.documentId) : [];
 
   const { data: problems } = await getLatestProblems(locale, 9);
 
@@ -124,6 +132,19 @@ export default async function Home() {
           href="/actualites?nomination=true"
           linkLabel={t("seeAll")}
         />
+
+        <div className="grid grid-cols-1 lg:grid-cols-14 gap-10">
+          <div className="lg:col-span-10">
+            {sport && (
+              <SubFeature2
+                thematic={sport}
+                items={sportItems}
+                filterParam="sous-theme"
+              />
+            )}
+          </div>
+          <div className="lg:col-span-4 min-h-64 bg-gray-200" />
+        </div>
       </MinWidthWrapper>
       <Footer />
     </main>
