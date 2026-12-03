@@ -29,7 +29,7 @@ const MagazineList = ({
         <div className={`${className ?? ''}`}>
             <div className='flex flex-col gap-2'>
                 <Separator className='data-[orientation=horizontal]:h-0.5 bg-primary' />
-                <h3 className='pb-5 font-srib text-neutral-700'>
+                <h3 className='pb-5 font-display uppercase text-neutral-700'>
                     {t.rich('title', {
                         accent: (chunks) => (
                             <span className='font-srib text-brand'>{chunks}</span>
