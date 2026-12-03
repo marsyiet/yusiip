@@ -140,5 +140,15 @@
         "month": "Ce mois",
         "year": "Cette année",
         "total": "Total"
+    },
+    "MagazineList": {
+        "title": "Les magazines <accent>(des acteurs urbains)</accent> lus pour vous...",
+        "seeAll": "Voir tous les magazines",
+        "empty": "Aucun magazine pour le moment."
+    },
+    "Magazine": {
+        "title": "Magazine",
+        "files": "Fichiers",
+        "download": "Télécharger et lire l'article complet"
     }
 }

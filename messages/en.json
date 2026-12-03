@@ -140,5 +140,15 @@
         "month": "This month",
         "year": "This year",
         "total": "Total"
+    },
+    "MagazineList": {
+        "title": "Magazines <accent>(of urban actors)</accent> you might like...",
+        "seeAll": "See all magazines",
+        "empty": "No magazines available at the moment."
+    },
+    "Magazine": {
+        "title": "Magazine",
+        "files": "Files",
+        "download": "Download and read the full article"
     }
 }

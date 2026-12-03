@@ -22,6 +22,10 @@ export interface StrapiBase {
 export interface StrapiMedia {
   id: number;
   url: string;
+  name?: string;
+  mime?: string;
+  ext?: string | null;
+  size?: number;
   alternativeText: string | null;
   width: number | null;
   height: number | null;
@@ -79,6 +83,14 @@ export interface EditorialFeature extends StrapiBase {
   cover: StrapiMedia | null;
   description: BlocksContent | null;
   articles?: Article[];
+}
+
+export interface Magazine extends StrapiBase {
+  title: string;
+  slug: string;
+  description: BlocksContent | null;
+  cover: StrapiMedia | null;
+  file?: StrapiMedia[] | null;
 }
 
 interface StrapiList<T> {
@@ -293,6 +305,21 @@ export const getFeatureArticles = (
     },
   });
 
+// Magazines
+export const getMagazines = (options?: Options) =>
+  request<StrapiList<Magazine>>("magazines", options);
+
+// Un magazine par son slug (cover et fichiers à télécharger)
+export const getMagazineBySlug = async (locale: string, slug: string) => {
+  const { data } = await getMagazines({
+    locale,
+    filters: { slug },
+    populate: ["cover", "file"],
+    pageSize: 1,
+  });
+  return data[0] ?? null;
+};
+
 // Extrait texte d'un article : premier bloc rich-text, Markdown retiré
 export const articleExcerpt = (article: Article, maxLength = 300) => {
   const block = article.blocks?.find(
@@ -327,7 +354,7 @@ const collectText = (nodes: unknown): string => {
     .join("");
 };
 
-// Extrait d'un champ Blocks (contenu d'un problème, description d'un dossier)
+// Extrait d'un champ Blocks (contenu d'un problème, description d'un dossier ou d'un magazine)
 export const blocksExcerpt = (content: BlocksContent | null, maxLength = 220) => {
   if (!content) return "";
   const text = collectText(content).replace(/\s+/g, " ").trim();

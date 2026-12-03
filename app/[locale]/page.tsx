@@ -3,6 +3,7 @@ import DossierList, { type DossierItem } from "@/components/custom/dossier-list"
 import Footer from "@/components/custom/footer";
 import GridList from "@/components/custom/grid-list";
 import Hero from "@/components/custom/hero";
+import MagazineList from "@/components/custom/magazine-list";
 import MinWidthWrapper from "@/components/custom/min-width-wrapper";
 import Navbar from "@/components/custom/navbar";
 import SubFeature from "@/components/custom/sub-feature";
@@ -16,6 +17,7 @@ import {
   getArticles,
   getEditorialFeatures,
   getLatestProblems,
+  getMagazines,
   getNominationArticles,
   getThematicArticles,
   getThematics,
@@ -95,6 +97,15 @@ export default async function Home() {
   const t = await getTranslations("GridList");
   const { data: nominations } = await getNominationArticles(locale, 4);
 
+  const { data: magazines } = await getMagazines({
+    locale,
+    populate: ["cover"],
+    sort: ["publishedAt:desc"],
+    pageSize: 4,
+  });
+
+
+
   return (
     <main className="relative">
       <Navbar thematics={thematics} />
@@ -145,6 +156,15 @@ export default async function Home() {
           </div>
           <div className="lg:col-span-4 min-h-64 bg-gray-200" />
         </div>
+
+        <MagazineList
+          items={magazines.map((m) => ({
+            id: m.documentId,
+            title: m.title,
+            image: mediaUrl(m.cover?.url) ?? "/images/une-vue-de-yaounde.jpg",
+            href: `/magazines/${m.slug}`,
+          }))}
+        />
       </MinWidthWrapper>
       <Footer />
     </main>
