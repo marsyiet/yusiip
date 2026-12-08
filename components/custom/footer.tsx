@@ -17,6 +17,13 @@ const about: { label: L; href: string; external?: boolean }[] = [
   { label: { fr: 'Archives', en: 'Archives' }, href: 'https://archives.yusiip.cm/', external: true },
 ]
 
+const icommunautes: { label: L; href: string }[] = [
+  { label: { fr: 'Décentralisation', en: 'Decentralization' }, href: '/decentralisation' },
+  { label: { fr: 'Développement local', en: 'Local development' }, href: '/developpement-local' },
+  { label: { fr: 'Finance locale', en: 'Local finance' }, href: '/finance-locale' },
+  { label: { fr: 'Technologie', en: 'Technology' }, href: '/technologie' },
+]
+
 const ministeres = [
   { name: 'MINAT', href: 'https://minat.gov.cm/' },
   { name: 'MINDCAF', href: 'https://mindcaf.gov.cm/fr/' },
@@ -41,11 +48,12 @@ const agences = [
   { name: 'MAETUR', href: 'https://www.maetur-cameroun.com/' },
   { name: 'MAGZI', href: 'https://magzicameroun.com/' },
   { name: 'SIC', href: 'https://sic.cm/' },
+  { name: 'CVUC', href: '#' },
+  { name: 'ARC', href: '#' },
 ]
 
 const collectivites = [
   { name: 'CUY', href: '#' },
-  { name: 'CVUC', href: '#' },
   { name: 'YDE I', href: '#' },
   { name: 'YDE II', href: '#' },
   { name: 'YDE III', href: '#' },
@@ -63,10 +71,11 @@ const text = {
     fr: 'Plateforme d\'Intégration et d\'Interopérabilité des Systèmes d\'information Urbains de Yaoundé.',
     en: 'Platform for the Integration and Interoperability of Yaoundé\'s Urban Information Systems.',
   },
+  icommunautes: { fr: 'iCommunautés', en: 'iCommunities' },
   usefulLinks: { fr: 'Liens utiles', en: 'Useful links' },
   ministries: { fr: 'Ministères', en: 'Ministries' },
   agencies: { fr: 'Agences', en: 'Agencies' },
-  councils: { fr: 'Collectivités', en: 'Local authorities' },
+  councils: { fr: 'Collectivités, Grand Yaoundé', en: 'Local authorities, Greater Yaoundé' },
   stats: { fr: 'Statistiques', en: 'Statistics' },
   visitorsMap: { fr: 'Carte des visiteurs', en: 'Visitors map' },
   rights: { fr: 'Tous droits réservés.', en: 'All rights reserved.' },
@@ -79,6 +88,13 @@ const Heading = ({ children }: { children: React.ReactNode }) => (
   <div className='mb-5'>
     <h4 className='text-base font-semibold text-white'>{children}</h4>
     <span className='mt-2 block h-0.5 w-8 bg-brand' />
+  </div>
+)
+
+const SubHeading = ({ children, accent }: { children: React.ReactNode; accent?: boolean }) => (
+  <div className='mb-4'>
+    <h5 className='text-sm font-medium text-white'>{children}</h5>
+    {accent && <span className='mt-2 block h-0.5 w-8 bg-orange-500' />}
   </div>
 )
 
@@ -100,56 +116,72 @@ const Footer = () => {
   return (
     <footer className='border-t border-white/10 bg-slate-800 text-white'>
       <MinWidthWrapper>
-        <div className='grid gap-10 py-12 lg:grid-cols-4'>
+        <div className='grid gap-x-16 gap-y-12 py-12 lg:grid-cols-9 lg:gap-x-20'>
 
           {/* A PROPOS */}
-          <div>
+          <div className='lg:col-span-3'>
             <Heading>YUSIIP</Heading>
-            <p className='mb-5 text-sm text-slate-300'>{text.description[locale]}</p>
-            <ul className='flex flex-col gap-2'>
-              {about.map((item) => (
-                <li key={item.href}>
-                  {item.external ? (
-                    <a href={item.href} target='_blank' rel='noopener noreferrer' className={linkClass}>
-                      {item.label[locale]}
-                    </a>
-                  ) : (
-                    <Link href={item.href} className={linkClass}>
-                      {item.label[locale]}
-                    </Link>
-                  )}
-                </li>
-              ))}
-            </ul>
+            <p className='mb-6 text-sm text-slate-300'>{text.description[locale]}</p>
+
+            <div className='grid grid-cols-2 gap-x-6 gap-y-8'>
+              <ul className='flex flex-col gap-2'>
+                {about.map((item) => (
+                  <li key={item.href}>
+                    {item.external ? (
+                      <a href={item.href} target='_blank' rel='noopener noreferrer' className={linkClass}>
+                        {item.label[locale]}
+                      </a>
+                    ) : (
+                      <Link href={item.href} className={linkClass}>
+                        {item.label[locale]}
+                      </Link>
+                    )}
+                  </li>
+                ))}
+              </ul>
+
+              <div>
+                <SubHeading accent>{text.icommunautes[locale]}</SubHeading>
+                <ul className='flex flex-col gap-2'>
+                  {icommunautes.map((item) => (
+                    <li key={item.href}>
+                      <Link href={item.href} className={linkClass}>
+                        {item.label[locale]}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
           </div>
 
           {/* LIENS UTILES */}
-          <div className='lg:col-span-2'>
+          <div className='lg:col-span-4'>
             <Heading>{text.usefulLinks[locale]}</Heading>
-            <div className='grid grid-cols-2 gap-8 sm:grid-cols-3'>
+            <div className='grid grid-cols-2 gap-x-2 gap-y-8 sm:grid-cols-3'>
               <div>
-                <h5 className='mb-3 text-sm font-medium text-white'>{text.ministries[locale]}</h5>
+                <SubHeading>{text.ministries[locale]}</SubHeading>
                 <LinkList items={ministeres} />
               </div>
               <div>
-                <h5 className='mb-3 text-sm font-medium text-white'>{text.agencies[locale]}</h5>
+                <SubHeading>{text.agencies[locale]}</SubHeading>
                 <LinkList items={agences} />
               </div>
               <div className='col-span-2 sm:col-span-1'>
-                <h5 className='mb-3 text-sm font-medium text-white'>{text.councils[locale]}</h5>
+                <SubHeading>{text.councils[locale]}</SubHeading>
                 <LinkList items={collectivites} />
               </div>
             </div>
           </div>
 
           {/* STATISTIQUES */}
-          <div>
+          <div className='lg:col-span-2'>
             <Heading>{text.stats[locale]}</Heading>
             <a
               href={`https://24counter.com/vmap/${COUNTER_ID}/`}
               target='_blank'
               rel='noopener noreferrer'
-              className='mb-5 block'
+              className='mb-6 block'
             >
               <img
                 src={`https://24counter.com/map/view.php?type=180&id=${COUNTER_ID}`}
@@ -157,14 +189,12 @@ const Footer = () => {
                 className='h-auto w-full max-w-[180px]'
               />
             </a>
-            <div className='mt-6'>
-              <VisitStats />
-            </div>
+            <VisitStats />
           </div>
         </div>
 
         {/* COPYRIGHT */}
-        <div className='flex flex-col items-center justify-between gap-3 border-t border-white/15 py-5 text-xs text-slate-300 sm:flex-row'>
+        <div className='flex flex-col items-center justify-between gap-3 border-t border-white/15 py-6 text-xs text-slate-300 sm:flex-row'>
           <p>
             © {new Date().getFullYear()} YUSIIP | {text.rights[locale]}
           </p>

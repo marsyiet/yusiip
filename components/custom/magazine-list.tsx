@@ -32,7 +32,7 @@ const MagazineList = ({
                 <h3 className='pb-5 font-display uppercase text-neutral-700'>
                     {t.rich('title', {
                         accent: (chunks) => (
-                            <span className='font-srib text-brand'>{chunks}</span>
+                            <span className='font-display text-brand'>{chunks}</span>
                         ),
                     })}
                 </h3>
