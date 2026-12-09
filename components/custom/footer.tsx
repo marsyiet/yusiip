@@ -77,7 +77,7 @@ const text = {
   usefulLinks: { fr: 'Liens utiles', en: 'Useful links' },
   ministries: { fr: 'Ministères', en: 'Ministries' },
   agencies: { fr: 'Agences', en: 'Agencies' },
-  councils: { fr: 'Collectivités, Grand Yaoundé (GY)', en: 'Local authorities, Greater Yaoundé (GY)' },
+  councils: { fr: 'Grand Yaoundé (GY)', en: 'Local authorities, Greater Yaoundé (GY)' },
   stats: { fr: 'Statistiques', en: 'Statistics' },
   visitorsMap: { fr: 'Carte des visiteurs', en: 'Visitors map' },
   rights: { fr: 'Tous droits réservés.', en: 'All rights reserved.' },
