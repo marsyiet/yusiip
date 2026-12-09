@@ -21,7 +21,8 @@ const icommunautes: { label: L; href: string }[] = [
   { label: { fr: 'Décentralisation', en: 'Decentralization' }, href: '/decentralisation' },
   { label: { fr: 'Développement local', en: 'Local development' }, href: '/developpement-local' },
   { label: { fr: 'Finance locale', en: 'Local finance' }, href: '/finance-locale' },
-  { label: { fr: 'Technologie', en: 'Technology' }, href: '/technologie' },
+  { label: { fr: 'Technologies', en: 'Technologies' }, href: '/technologies' },
+  { label: { fr: 'TIC-VILLE', en: 'TIC-VILLE' }, href: 'https://tic-ville.vercel.app/' },
 ]
 
 const ministeres = [
