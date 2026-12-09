@@ -47,14 +47,16 @@ const ministeres = [
 ]
 
 const agences = [
+  { name: 'ARC', href: '#' },
   { name: 'CFC', href: 'https://creditfoncier.cm/fr/' },
+  { name: 'CVUC', href: '#' },
   { name: 'FEICOM', href: 'https://feicom.cm/' },
   { name: 'INS', href: 'https://www.ins.nat.tn/' },
   { name: 'MAETUR', href: 'https://www.maetur-cameroun.com/' },
   { name: 'MAGZI', href: 'https://magzicameroun.com/' },
   { name: 'SIC', href: 'https://sic.cm/' },
-  { name: 'CVUC', href: '#' },
-  { name: 'ARC', href: '#' },
+  
+  
 ]
 
 const collectivites = [
