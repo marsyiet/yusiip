@@ -79,7 +79,7 @@ const text = {
   icommunautes: { fr: 'iCommunautés', en: 'iCommunities' },
   usefulLinks: { fr: 'Liens utiles', en: 'Useful links' },
   ministries: { fr: 'Ministères', en: 'Ministries' },
-  agencies: { fr: 'Agences', en: 'Agencies' },
+  agencies: { fr: 'Agences & Associations', en: 'Agencies & associations' },
   councils: { fr: 'Grand Yaoundé (GY)', en: 'Local authorities, Greater Yaoundé (GY)' },
   stats: { fr: 'Statistiques', en: 'Statistics' },
   visitorsMap: { fr: 'Carte des visiteurs', en: 'Visitors map' },
