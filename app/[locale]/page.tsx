@@ -166,7 +166,7 @@ export default async function Home() {
           }))}
         />
       </MinWidthWrapper>
-      <Footer />
+      <Footer thematics={thematics} />
     </main>
   );
 }

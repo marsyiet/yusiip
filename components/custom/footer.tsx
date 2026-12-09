@@ -1,22 +1,23 @@
 import React from 'react'
-import Link from 'next/link'
 import { useLocale } from 'next-intl'
+import { Link } from '@/i18n/navigation'
 import MinWidthWrapper from './min-width-wrapper'
 import VisitStats from './visit-stats'
+import type { Thematic } from '@/lib/strapi'
 
 type L = { fr: string; en: string }
 
 const COUNTER_ID = '1532342680'
 
-const about: { label: L; href: string; external?: boolean }[] = [
+const about: { label: L; href: string; external?: boolean; thematic?: string }[] = [
   { label: { fr: 'À propos', en: 'About' }, href: '/a-propos' },
   { label: { fr: 'Données', en: 'Data' }, href: '/donnees' },
   { label: { fr: 'Chiffres clés', en: 'Key figures' }, href: '/chiffres-cles' },
   { label: { fr: 'Acteurs', en: 'Stakeholders' }, href: '/acteurs' },
   { label: { fr: 'Projets GY', en: 'Projects GY' }, href: '/projets' },
-  { label: { fr: 'Urbanisme', en: 'Urbanism' }, href: '/urbanisme' },
-  { label: { fr: 'Aménagement', en: 'Planning' }, href: '/amenagement' },
-  { label: { fr: 'Environnement', en: 'Environment' }, href: '/environnement' },
+  { label: { fr: 'Urbanisme', en: 'Urbanism' }, href: '/actualites', thematic: 'urbanisme' },
+  { label: { fr: 'Aménagement', en: 'Planning' }, href: '/actualites', thematic: 'amenagement' },
+  { label: { fr: 'Environnement', en: 'Environment' }, href: '/actualites', thematic: 'environnement' },
   { label: { fr: 'Contact', en: 'Contact' }, href: '/contact' },
   { label: { fr: 'Archives', en: 'Archives' }, href: 'https://archives.yusiip.cm/', external: true },
 ]
@@ -55,8 +56,6 @@ const agences = [
   { name: 'MAETUR', href: 'https://www.maetur-cameroun.com/' },
   { name: 'MAGZI', href: 'https://magzicameroun.com/' },
   { name: 'SIC', href: 'https://sic.cm/' },
-  
-  
 ]
 
 const collectivites = [
@@ -91,6 +90,9 @@ const text = {
 
 const linkClass = 'text-sm text-slate-300 transition-colors hover:text-white'
 
+const normalize = (s: string) =>
+  s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+
 const Heading = ({ children }: { children: React.ReactNode }) => (
   <div className='mb-5'>
     <h4 className='text-base font-semibold text-white'>{children}</h4>
@@ -117,8 +119,18 @@ const LinkList = ({ items }: { items: { name: string; href: string }[] }) => (
   </ul>
 )
 
-const Footer = () => {
+interface FooterProps {
+  thematics?: Thematic[]
+}
+
+const Footer = ({ thematics = [] }: FooterProps) => {
   const locale = useLocale() as 'fr' | 'en'
+
+  const resolveHref = (item: { href: string; thematic?: string }) => {
+    if (!item.thematic) return item.href
+    const match = thematics.find((th) => normalize(th.title).includes(item.thematic as string))
+    return match ? `/actualites?thematique=${match.documentId}` : item.href
+  }
 
   return (
     <footer className='border-t border-white/10 bg-slate-800 text-white'>
@@ -133,13 +145,13 @@ const Footer = () => {
             <div className='grid grid-cols-2 gap-x-6 gap-y-8'>
               <ul className='flex flex-col gap-2'>
                 {about.map((item) => (
-                  <li key={item.href}>
+                  <li key={item.label.fr}>
                     {item.external ? (
                       <a href={item.href} target='_blank' rel='noopener noreferrer' className={linkClass}>
                         {item.label[locale]}
                       </a>
                     ) : (
-                      <Link href={item.href} className={linkClass}>
+                      <Link href={resolveHref(item)} className={linkClass}>
                         {item.label[locale]}
                       </Link>
                     )}
