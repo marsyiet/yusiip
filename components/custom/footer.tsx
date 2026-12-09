@@ -13,7 +13,9 @@ const about: { label: L; href: string; external?: boolean }[] = [
   { label: { fr: 'Données', en: 'Data' }, href: '/donnees' },
   { label: { fr: 'Chiffres clés', en: 'Key figures' }, href: '/chiffres-cles' },
   { label: { fr: 'Acteurs', en: 'Stakeholders' }, href: '/acteurs' },
-  { label: { fr: 'Projets', en: 'Projects' }, href: '/projets' },
+  { label: { fr: 'Projets GY', en: 'Projects GY' }, href: '/projets' },
+  { label: { fr: 'Urbanisme', en: 'Urbanism' }, href: '/urbanisme' },
+  { label: { fr: 'Aménagement', en: 'Planning' }, href: '/amenagement' },
   { label: { fr: 'Contact', en: 'Contact' }, href: '/contact' },
   { label: { fr: 'Archives', en: 'Archives' }, href: 'https://archives.yusiip.cm/', external: true },
 ]
