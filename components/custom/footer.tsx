@@ -16,6 +16,7 @@ const about: { label: L; href: string; external?: boolean }[] = [
   { label: { fr: 'Projets GY', en: 'Projects GY' }, href: '/projets' },
   { label: { fr: 'Urbanisme', en: 'Urbanism' }, href: '/urbanisme' },
   { label: { fr: 'Aménagement', en: 'Planning' }, href: '/amenagement' },
+  { label: { fr: 'Environnement', en: 'Environment' }, href: '/environnement' },
   { label: { fr: 'Contact', en: 'Contact' }, href: '/contact' },
   { label: { fr: 'Archives', en: 'Archives' }, href: 'https://archives.yusiip.cm/', external: true },
 ]
