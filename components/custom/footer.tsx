@@ -47,11 +47,11 @@ const ministeres = [
 ]
 
 const agences = [
-  { name: 'ARC', href: '#' },
+  { name: 'ARC', href: 'https://arc.cm/fr/' },
   { name: 'CFC', href: 'https://creditfoncier.cm/fr/' },
-  { name: 'CVUC', href: '#' },
+  { name: 'CVUC', href: 'https://cvuc-uccc.com/' },
   { name: 'FEICOM', href: 'https://feicom.cm/' },
-  { name: 'INS', href: 'https://www.ins.nat.tn/' },
+  { name: 'INS', href: 'https://ins-cameroun.cm/' },
   { name: 'MAETUR', href: 'https://www.maetur-cameroun.com/' },
   { name: 'MAGZI', href: 'https://magzicameroun.com/' },
   { name: 'SIC', href: 'https://sic.cm/' },
@@ -60,7 +60,7 @@ const agences = [
 ]
 
 const collectivites = [
-  { name: 'CUY', href: '#' },
+  { name: 'CUY', href: 'https://yaounde.cm/' },
   { name: 'YDE I', href: '#' },
   { name: 'YDE II', href: '#' },
   { name: 'YDE III', href: '#' },
