@@ -13,6 +13,7 @@ const about: { label: L; href: string; external?: boolean }[] = [
   { label: { fr: 'Données', en: 'Data' }, href: '/donnees' },
   { label: { fr: 'Chiffres clés', en: 'Key figures' }, href: '/chiffres-cles' },
   { label: { fr: 'Acteurs', en: 'Stakeholders' }, href: '/acteurs' },
+  { label: { fr: 'Projets', en: 'Projects' }, href: '/projets' },
   { label: { fr: 'Contact', en: 'Contact' }, href: '/contact' },
   { label: { fr: 'Archives', en: 'Archives' }, href: 'https://archives.yusiip.cm/', external: true },
 ]
@@ -76,7 +77,7 @@ const text = {
   usefulLinks: { fr: 'Liens utiles', en: 'Useful links' },
   ministries: { fr: 'Ministères', en: 'Ministries' },
   agencies: { fr: 'Agences', en: 'Agencies' },
-  councils: { fr: 'Collectivités, Grand Yaoundé', en: 'Local authorities, Greater Yaoundé' },
+  councils: { fr: 'Collectivités, Grand Yaoundé (GY)', en: 'Local authorities, Greater Yaoundé (GY)' },
   stats: { fr: 'Statistiques', en: 'Statistics' },
   visitorsMap: { fr: 'Carte des visiteurs', en: 'Visitors map' },
   rights: { fr: 'Tous droits réservés.', en: 'All rights reserved.' },
