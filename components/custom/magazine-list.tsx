@@ -44,7 +44,7 @@ const MagazineList = ({
                                 <img
                                     src={item.image}
                                     alt={item.title}
-                                    className='aspect-[4/3] w-full object-cover object-top'
+                                    className='aspect-[4/3] w-full object-cover object-top border'
                                 />
                             </Link>
                             <h4>
