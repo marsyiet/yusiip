@@ -39,7 +39,7 @@ export default async function MagazinePage({ params }: Props) {
             <img
               src={cover}
               alt={magazine.cover?.alternativeText ?? magazine.title}
-              className="aspect-[16/9] w-full object-cover"
+              className="aspect-[16/12] w-full object-cover object-top"
             />
           )}
 
